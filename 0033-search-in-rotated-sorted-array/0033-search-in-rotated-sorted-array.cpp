@@ -14,8 +14,8 @@ public:
                     low=mid+1;
                 }
             }
-            else if(nums[mid+1]<=nums[high]){
-                if(nums[mid+1]<=target && nums[high]>=target){
+            else if(nums[mid]<=nums[high]){
+                if(nums[mid]<=target && nums[high]>=target){
                     low=mid+1;
                 }else{
                     high=mid-1;
