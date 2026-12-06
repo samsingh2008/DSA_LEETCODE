@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0229-majority-element-ii) |
+| [0283-move-zeroes](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 ## Union-Find
 |  |
