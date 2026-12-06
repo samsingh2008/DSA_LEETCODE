@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0493-reverse-pairs) |
+| [0540-single-element-in-a-sorted-array](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0704-binary-search) |
 | [1672-richest-customer-wealth](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/1672-richest-customer-wealth) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0493-reverse-pairs) |
+| [0540-single-element-in-a-sorted-array](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/samsingh2008/DSA_LEETCODE/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
