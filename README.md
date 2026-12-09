@@ -14,7 +14,7 @@ A personal C++ Data Structures and Algorithms practice repository following [Str
 
 ## Folder Structure
 
-Solutions are stored directly inside their respective topic folders.
+Solutions are stored directly inside their respective topic folders.For Example :
 
 ```text
 DSA_LEETCODE/
